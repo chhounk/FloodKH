@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T23:38:45.005472+00:00",
+  "generated_at": "2026-11-30T05:53:22.307037+00:00",
   "model_version": "1.0.0",
   "data_sources_status": {
     "open_meteo": "ok",
@@ -28,17 +28,16 @@
           "vulnerability": 8
         },
         "factors": [
-          "Low rainfall",
-          "Dry soil conditions"
+          "Dry conditions"
         ],
-        "rainfall_24h_mm": 4.7,
-        "rainfall_3d_mm": 17.4,
-        "rainfall_7d_mm": 17.6,
-        "forecast_24h_mm": 3.5,
-        "forecast_48h_mm": 2.8,
-        "forecast_72h_mm": 13.0,
-        "soil_moisture": 0.08,
-        "soil_moisture_deep": 0.24,
+        "rainfall_24h_mm": null,
+        "rainfall_3d_mm": null,
+        "rainfall_7d_mm": null,
+        "forecast_24h_mm": null,
+        "forecast_48h_mm": null,
+        "forecast_72h_mm": null,
+        "soil_moisture": null,
+        "soil_moisture_deep": null,
         "river_discharge_ratio": 0.0
       },
       "forecast": {
@@ -58,8 +57,7 @@
             "vulnerability": 8
           },
           "factors": [
-            "Low rainfall",
-            "Dry soil conditions"
+            "Dry conditions"
           ]
         },
         "t48h": {
@@ -78,27 +76,26 @@
             "vulnerability": 8
           },
           "factors": [
-            "Low rainfall",
-            "Dry soil conditions"
+            "Dry conditions"
           ]
         },
         "t72h": {
           "level": 0,
           "label": "NORMAL",
-          "score": 13,
-          "score_low": 9,
-          "score_high": 16,
+          "score": 8,
+          "score_low": 5,
+          "score_high": 10,
           "confidence": "low",
           "key_driver": "Forecast rainfall accumulation",
           "component_scores": {
-            "rainfall": 5,
+            "rainfall": 0,
             "soil": 0,
             "river": 0,
             "satellite": 0,
             "vulnerability": 8
           },
           "factors": [
-            "Dry soil conditions"
+            "Dry conditions"
           ]
         }
       }
@@ -122,19 +119,17 @@
           "vulnerability": 13
         },
         "factors": [
-          "Low rainfall",
-          "Dry soil conditions",
           "Poor drainage infrastructure",
           "Low elevation (9.0 m)"
         ],
-        "rainfall_24h_mm": 4.7,
-        "rainfall_3d_mm": 17.4,
-        "rainfall_7d_mm": 17.6,
-        "forecast_24h_mm": 3.5,
-        "forecast_48h_mm": 2.8,
-        "forecast_72h_mm": 13.0,
-        "soil_moisture": 0.08,
-        "soil_moisture_deep": 0.24,
+        "rainfall_24h_mm": null,
+        "rainfall_3d_mm": null,
+        "rainfall_7d_mm": null,
+        "forecast_24h_mm": null,
+        "forecast_48h_mm": null,
+        "forecast_72h_mm": null,
+        "soil_moisture": null,
+        "soil_moisture_deep": null,
         "river_discharge_ratio": 0.0
       },
       "forecast": {
@@ -154,8 +149,6 @@
             "vulnerability": 13
           },
           "factors": [
-            "Low rainfall",
-            "Dry soil conditions",
             "Poor drainage infrastructure",
             "Low elevation (9.0 m)"
           ]
@@ -176,8 +169,6 @@
             "vulnerability": 13
           },
           "factors": [
-            "Low rainfall",
-            "Dry soil conditions",
             "Poor drainage infrastructure",
             "Low elevation (9.0 m)"
           ]
@@ -185,20 +176,19 @@
         "t72h": {
           "level": 0,
           "label": "NORMAL",
-          "score": 18,
-          "score_low": 12,
-          "score_high": 23,
+          "score": 13,
+          "score_low": 9,
+          "score_high": 16,
           "confidence": "low",
           "key_driver": "Forecast rainfall accumulation",
           "component_scores": {
-            "rainfall": 5,
+            "rainfall": 0,
             "soil": 0,
             "river": 0,
             "satellite": 0,
             "vulnerability": 13
           },
           "factors": [
-            "Dry soil conditions",
             "Poor drainage infrastructure",
             "Low elevation (9.0 m)"
           ]
@@ -224,17 +214,16 @@
           "vulnerability": 7
         },
         "factors": [
-          "Low rainfall",
-          "Dry soil conditions"
+          "Dry conditions"
         ],
-        "rainfall_24h_mm": 4.7,
-        "rainfall_3d_mm": 17.4,
-        "rainfall_7d_mm": 17.6,
-        "forecast_24h_mm": 3.5,
-        "forecast_48h_mm": 2.8,
-        "forecast_72h_mm": 13.0,
-        "soil_moisture": 0.08,
-        "soil_moisture_deep": 0.24,
+        "rainfall_24h_mm": null,
+        "rainfall_3d_mm": null,
+        "rainfall_7d_mm": null,
+        "forecast_24h_mm": null,
+        "forecast_48h_mm": null,
+        "forecast_72h_mm": null,
+        "soil_moisture": null,
+        "soil_moisture_deep": null,
         "river_discharge_ratio": 0.0
       },
       "forecast": {
@@ -254,8 +243,7 @@
             "vulnerability": 7
           },
           "factors": [
-            "Low rainfall",
-            "Dry soil conditions"
+            "Dry conditions"
           ]
         },
         "t48h": {
@@ -274,27 +262,26 @@
             "vulnerability": 7
           },
           "factors": [
-            "Low rainfall",
-            "Dry soil conditions"
+            "Dry conditions"
           ]
         },
         "t72h": {
           "level": 0,
           "label": "NORMAL",
-          "score": 12,
-          "score_low": 8,
-          "score_high": 15,
+          "score": 7,
+          "score_low": 4,
+          "score_high": 9,
           "confidence": "low",
           "key_driver": "Forecast rainfall accumulation",
           "component_scores": {
-            "rainfall": 5,
+            "rainfall": 0,
             "soil": 0,
             "river": 0,
             "satellite": 0,
             "vulnerability": 7
           },
           "factors": [
-            "Dry soil conditions"
+            "Dry conditions"
           ]
         }
       }
@@ -318,17 +305,16 @@
           "vulnerability": 7
         },
         "factors": [
-          "Low rainfall",
-          "Dry soil conditions"
+          "Dry conditions"
         ],
-        "rainfall_24h_mm": 3.7,
-        "rainfall_3d_mm": 18.9,
-        "rainfall_7d_mm": 19.0,
-        "forecast_24h_mm": 2.9,
-        "forecast_48h_mm": 3.7,
-        "forecast_72h_mm": 11.4,
-        "soil_moisture": 0.06,
-        "soil_moisture_deep": 0.24,
+        "rainfall_24h_mm": null,
+        "rainfall_3d_mm": null,
+        "rainfall_7d_mm": null,
+        "forecast_24h_mm": null,
+        "forecast_48h_mm": null,
+        "forecast_72h_mm": null,
+        "soil_moisture": null,
+        "soil_moisture_deep": null,
         "river_discharge_ratio": 0.0
       },
       "forecast": {
@@ -348,8 +334,7 @@
             "vulnerability": 7
           },
           "factors": [
-            "Low rainfall",
-            "Dry soil conditions"
+            "Dry conditions"
           ]
         },
         "t48h": {
@@ -368,27 +353,26 @@
             "vulnerability": 7
           },
           "factors": [
-            "Low rainfall",
-            "Dry soil conditions"
+            "Dry conditions"
           ]
         },
         "t72h": {
           "level": 0,
           "label": "NORMAL",
-          "score": 12,
-          "score_low": 8,
-          "score_high": 15,
+          "score": 7,
+          "score_low": 4,
+          "score_high": 9,
           "confidence": "low",
           "key_driver": "Forecast rainfall accumulation",
           "component_scores": {
-            "rainfall": 5,
+            "rainfall": 0,
             "soil": 0,
             "river": 0,
             "satellite": 0,
             "vulnerability": 7
           },
           "factors": [
-            "Dry soil conditions"
+            "Dry conditions"
           ]
         }
       }
@@ -412,20 +396,18 @@
           "vulnerability": 15
         },
         "factors": [
-          "Low rainfall",
-          "Dry soil conditions",
           "Poor drainage infrastructure",
           "Low elevation (7.5 m)",
           "High flood history area"
         ],
-        "rainfall_24h_mm": 2.0,
-        "rainfall_3d_mm": 13.3,
-        "rainfall_7d_mm": 13.4,
-        "forecast_24h_mm": 3.3,
-        "forecast_48h_mm": 3.1,
-        "forecast_72h_mm": 11.9,
-        "soil_moisture": 0.25,
-        "soil_moisture_deep": 0.28,
+        "rainfall_24h_mm": null,
+        "rainfall_3d_mm": null,
+        "rainfall_7d_mm": null,
+        "forecast_24h_mm": null,
+        "forecast_48h_mm": null,
+        "forecast_72h_mm": null,
+        "soil_moisture": null,
+        "soil_moisture_deep": null,
         "river_discharge_ratio": 0.0
       },
       "forecast": {
@@ -445,8 +427,6 @@
             "vulnerability": 15
           },
           "factors": [
-            "Low rainfall",
-            "Dry soil conditions",
             "Poor drainage infrastructure",
             "Low elevation (7.5 m)",
             "High flood history area"
@@ -468,8 +448,6 @@
             "vulnerability": 15
           },
           "factors": [
-            "Low rainfall",
-            "Dry soil conditions",
             "Poor drainage infrastructure",
             "Low elevation (7.5 m)",
             "High flood history area"
@@ -478,20 +456,19 @@
         "t72h": {
           "level": 0,
           "label": "NORMAL",
-          "score": 20,
-          "score_low": 14,
-          "score_high": 26,
+          "score": 15,
+          "score_low": 10,
+          "score_high": 19,
           "confidence": "low",
           "key_driver": "Forecast rainfall accumulation",
           "component_scores": {
-            "rainfall": 5,
+            "rainfall": 0,
             "soil": 0,
             "river": 0,
             "satellite": 0,
             "vulnerability": 15
           },
           "factors": [
-            "Dry soil conditions",
             "Poor drainage infrastructure",
             "Low elevation (7.5 m)",
             "High flood history area"
@@ -509,27 +486,28 @@
         "district_id": "mean_chey",
         "level": 0,
         "label": "NORMAL",
-        "score": 16,
+        "score": 13,
         "component_scores": {
-          "rainfall": 3,
+          "rainfall": 0,
           "soil": 0,
           "river": 0,
           "satellite": 0,
           "vulnerability": 13
         },
         "factors": [
+          "Low rainfall",
           "Dry soil conditions",
           "Poor drainage infrastructure",
           "Low elevation (8.0 m)",
           "High flood history area"
         ],
-        "rainfall_24h_mm": 2.6,
-        "rainfall_3d_mm": 14.3,
-        "rainfall_7d_mm": 14.4,
-        "forecast_24h_mm": 4.5,
-        "forecast_48h_mm": 2.9,
-        "forecast_72h_mm": 15.0,
-        "soil_moisture": 0.12,
+        "rainfall_24h_mm": 2.2,
+        "rainfall_3d_mm": 14.6,
+        "rainfall_7d_mm": 14.7,
+        "forecast_24h_mm": 1.8,
+        "forecast_48h_mm": 1.5,
+        "forecast_72h_mm": 4.8,
+        "soil_moisture": 0.11,
         "soil_moisture_deep": 0.2,
         "river_discharge_ratio": 0.0
       },
@@ -537,19 +515,20 @@
         "t24h": {
           "level": 0,
           "label": "NORMAL",
-          "score": 16,
-          "score_low": 14,
-          "score_high": 17,
+          "score": 13,
+          "score_low": 11,
+          "score_high": 14,
           "confidence": "high",
           "key_driver": "Forecast rainfall accumulation",
           "component_scores": {
-            "rainfall": 3,
+            "rainfall": 0,
             "soil": 0,
             "river": 0,
             "satellite": 0,
             "vulnerability": 13
           },
           "factors": [
+            "Low rainfall",
             "Dry soil conditions",
             "Poor drainage infrastructure",
             "Low elevation (8.0 m)",
@@ -559,19 +538,20 @@
         "t48h": {
           "level": 0,
           "label": "NORMAL",
-          "score": 16,
-          "score_low": 12,
-          "score_high": 19,
+          "score": 13,
+          "score_low": 10,
+          "score_high": 15,
           "confidence": "medium",
           "key_driver": "Forecast rainfall accumulation",
           "component_scores": {
-            "rainfall": 3,
+            "rainfall": 0,
             "soil": 0,
             "river": 0,
             "satellite": 0,
             "vulnerability": 13
           },
           "factors": [
+            "Low rainfall",
             "Dry soil conditions",
             "Poor drainage infrastructure",
             "Low elevation (8.0 m)",
@@ -579,21 +559,22 @@
           ]
         },
         "t72h": {
-          "level": 1,
-          "label": "WATCH",
-          "score": 21,
-          "score_low": 14,
-          "score_high": 27,
+          "level": 0,
+          "label": "NORMAL",
+          "score": 13,
+          "score_low": 9,
+          "score_high": 16,
           "confidence": "low",
           "key_driver": "Forecast rainfall accumulation",
           "component_scores": {
-            "rainfall": 8,
+            "rainfall": 0,
             "soil": 0,
             "river": 0,
             "satellite": 0,
             "vulnerability": 13
           },
           "factors": [
+            "Low rainfall",
             "Dry soil conditions",
             "Poor drainage infrastructure",
             "Low elevation (8.0 m)",
@@ -610,14 +591,14 @@
       "lon": 104.89,
       "current": {
         "district_id": "russey_keo",
-        "level": 0,
-        "label": "NORMAL",
-        "score": 18,
+        "level": 1,
+        "label": "WATCH",
+        "score": 22,
         "component_scores": {
           "rainfall": 5,
           "soil": 0,
           "river": 0,
-          "satellite": 0,
+          "satellite": 4,
           "vulnerability": 13
         },
         "factors": [
@@ -625,30 +606,30 @@
           "Poor drainage infrastructure",
           "Low elevation (9.5 m)"
         ],
-        "rainfall_24h_mm": 8.4,
-        "rainfall_3d_mm": 32.0,
-        "rainfall_7d_mm": 32.1,
-        "forecast_24h_mm": 3.0,
-        "forecast_48h_mm": 4.9,
-        "forecast_72h_mm": 6.7,
-        "soil_moisture": 0.2,
+        "rainfall_24h_mm": 8.2,
+        "rainfall_3d_mm": 32.3,
+        "rainfall_7d_mm": 32.4,
+        "forecast_24h_mm": 0.8,
+        "forecast_48h_mm": 0.1,
+        "forecast_72h_mm": 4.5,
+        "soil_moisture": 0.17,
         "soil_moisture_deep": 0.25,
         "river_discharge_ratio": 0.0
       },
       "forecast": {
         "t24h": {
-          "level": 0,
-          "label": "NORMAL",
-          "score": 18,
-          "score_low": 16,
-          "score_high": 19,
+          "level": 1,
+          "label": "WATCH",
+          "score": 22,
+          "score_low": 19,
+          "score_high": 24,
           "confidence": "high",
           "key_driver": "Forecast rainfall accumulation",
           "component_scores": {
             "rainfall": 5,
             "soil": 0,
             "river": 0,
-            "satellite": 0,
+            "satellite": 4,
             "vulnerability": 13
           },
           "factors": [
@@ -658,18 +639,18 @@
           ]
         },
         "t48h": {
-          "level": 0,
-          "label": "NORMAL",
-          "score": 18,
-          "score_low": 14,
-          "score_high": 21,
+          "level": 1,
+          "label": "WATCH",
+          "score": 22,
+          "score_low": 17,
+          "score_high": 26,
           "confidence": "medium",
           "key_driver": "Forecast rainfall accumulation",
           "component_scores": {
             "rainfall": 5,
             "soil": 0,
             "river": 0,
-            "satellite": 0,
+            "satellite": 4,
             "vulnerability": 13
           },
           "factors": [
@@ -679,18 +660,18 @@
           ]
         },
         "t72h": {
-          "level": 0,
-          "label": "NORMAL",
-          "score": 18,
-          "score_low": 12,
-          "score_high": 23,
+          "level": 1,
+          "label": "WATCH",
+          "score": 22,
+          "score_low": 15,
+          "score_high": 28,
           "confidence": "low",
           "key_driver": "Forecast rainfall accumulation",
           "component_scores": {
             "rainfall": 5,
             "soil": 0,
             "river": 0,
-            "satellite": 0,
+            "satellite": 4,
             "vulnerability": 13
           },
           "factors": [
@@ -725,14 +706,14 @@
           "Poor drainage infrastructure",
           "High flood history area"
         ],
-        "rainfall_24h_mm": 3.7,
-        "rainfall_3d_mm": 18.9,
-        "rainfall_7d_mm": 19.0,
-        "forecast_24h_mm": 2.9,
-        "forecast_48h_mm": 3.7,
-        "forecast_72h_mm": 11.4,
+        "rainfall_24h_mm": 3.6,
+        "rainfall_3d_mm": 19.3,
+        "rainfall_7d_mm": 19.4,
+        "forecast_24h_mm": 0.9,
+        "forecast_48h_mm": 1.9,
+        "forecast_72h_mm": 3.9,
         "soil_moisture": 0.06,
-        "soil_moisture_deep": 0.24,
+        "soil_moisture_deep": 0.23,
         "river_discharge_ratio": 0.0
       },
       "forecast": {
@@ -783,19 +764,20 @@
         "t72h": {
           "level": 0,
           "label": "NORMAL",
-          "score": 19,
-          "score_low": 13,
-          "score_high": 24,
+          "score": 14,
+          "score_low": 9,
+          "score_high": 18,
           "confidence": "low",
           "key_driver": "Forecast rainfall accumulation",
           "component_scores": {
-            "rainfall": 5,
+            "rainfall": 0,
             "soil": 0,
             "river": 0,
             "satellite": 0,
             "vulnerability": 14
           },
           "factors": [
+            "Low rainfall",
             "Dry soil conditions",
             "Poor drainage infrastructure",
             "High flood history area"
@@ -826,14 +808,14 @@
           "Dry soil conditions",
           "Poor drainage infrastructure"
         ],
-        "rainfall_24h_mm": 3.7,
-        "rainfall_3d_mm": 18.9,
-        "rainfall_7d_mm": 19.0,
-        "forecast_24h_mm": 2.9,
-        "forecast_48h_mm": 3.7,
-        "forecast_72h_mm": 11.4,
+        "rainfall_24h_mm": 3.6,
+        "rainfall_3d_mm": 19.3,
+        "rainfall_7d_mm": 19.4,
+        "forecast_24h_mm": 0.9,
+        "forecast_48h_mm": 1.9,
+        "forecast_72h_mm": 3.9,
         "soil_moisture": 0.06,
-        "soil_moisture_deep": 0.24,
+        "soil_moisture_deep": 0.23,
         "river_discharge_ratio": 0.0
       },
       "forecast": {
@@ -882,19 +864,20 @@
         "t72h": {
           "level": 0,
           "label": "NORMAL",
-          "score": 16,
-          "score_low": 11,
-          "score_high": 20,
+          "score": 11,
+          "score_low": 7,
+          "score_high": 14,
           "confidence": "low",
           "key_driver": "Forecast rainfall accumulation",
           "component_scores": {
-            "rainfall": 5,
+            "rainfall": 0,
             "soil": 0,
             "river": 0,
             "satellite": 0,
             "vulnerability": 11
           },
           "factors": [
+            "Low rainfall",
             "Dry soil conditions",
             "Poor drainage infrastructure"
           ]
@@ -926,33 +909,34 @@
           "Low elevation (7.0 m)",
           "High flood history area"
         ],
-        "rainfall_24h_mm": 8.7,
-        "rainfall_3d_mm": 28.5,
-        "rainfall_7d_mm": 28.7,
-        "forecast_24h_mm": 2.2,
-        "forecast_48h_mm": 4.1,
-        "forecast_72h_mm": 8.0,
-        "soil_moisture": 0.23,
-        "soil_moisture_deep": 0.28,
+        "rainfall_24h_mm": 8.5,
+        "rainfall_3d_mm": 28.7,
+        "rainfall_7d_mm": 28.9,
+        "forecast_24h_mm": 1.1,
+        "forecast_48h_mm": 0.2,
+        "forecast_72h_mm": 4.6,
+        "soil_moisture": 0.22,
+        "soil_moisture_deep": 0.27,
         "river_discharge_ratio": 0.0
       },
       "forecast": {
         "t24h": {
           "level": 0,
           "label": "NORMAL",
-          "score": 18,
-          "score_low": 16,
-          "score_high": 19,
+          "score": 13,
+          "score_low": 11,
+          "score_high": 14,
           "confidence": "high",
           "key_driver": "Forecast rainfall accumulation",
           "component_scores": {
-            "rainfall": 5,
+            "rainfall": 0,
             "soil": 0,
             "river": 0,
             "satellite": 0,
             "vulnerability": 13
           },
           "factors": [
+            "Low rainfall",
             "Dry soil conditions",
             "Poor drainage infrastructure",
             "Low elevation (7.0 m)",
@@ -1029,13 +1013,13 @@
           "Low elevation (8.5 m)",
           "High flood history area"
         ],
-        "rainfall_24h_mm": 8.4,
-        "rainfall_3d_mm": 32.0,
-        "rainfall_7d_mm": 32.1,
-        "forecast_24h_mm": 3.0,
-        "forecast_48h_mm": 4.9,
-        "forecast_72h_mm": 6.7,
-        "soil_moisture": 0.2,
+        "rainfall_24h_mm": 8.2,
+        "rainfall_3d_mm": 32.3,
+        "rainfall_7d_mm": 32.4,
+        "forecast_24h_mm": 0.8,
+        "forecast_48h_mm": 0.1,
+        "forecast_72h_mm": 4.5,
+        "soil_moisture": 0.17,
         "soil_moisture_deep": 0.25,
         "river_discharge_ratio": 0.0
       },
@@ -1118,27 +1102,28 @@
         "district_id": "chbar_ampov",
         "level": 0,
         "label": "NORMAL",
-        "score": 18,
+        "score": 15,
         "component_scores": {
-          "rainfall": 3,
+          "rainfall": 0,
           "soil": 0,
           "river": 0,
           "satellite": 0,
           "vulnerability": 15
         },
         "factors": [
+          "Low rainfall",
           "Dry soil conditions",
           "Poor drainage infrastructure",
           "Low elevation (6.5 m)",
           "High flood history area"
         ],
-        "rainfall_24h_mm": 2.6,
-        "rainfall_3d_mm": 14.3,
-        "rainfall_7d_mm": 14.4,
-        "forecast_24h_mm": 4.5,
-        "forecast_48h_mm": 2.9,
-        "forecast_72h_mm": 15.0,
-        "soil_moisture": 0.12,
+        "rainfall_24h_mm": 2.2,
+        "rainfall_3d_mm": 14.6,
+        "rainfall_7d_mm": 14.7,
+        "forecast_24h_mm": 1.8,
+        "forecast_48h_mm": 1.5,
+        "forecast_72h_mm": 4.8,
+        "soil_moisture": 0.11,
         "soil_moisture_deep": 0.2,
         "river_discharge_ratio": 0.0
       },
@@ -1146,19 +1131,20 @@
         "t24h": {
           "level": 0,
           "label": "NORMAL",
-          "score": 18,
-          "score_low": 16,
-          "score_high": 19,
+          "score": 15,
+          "score_low": 13,
+          "score_high": 16,
           "confidence": "high",
           "key_driver": "Forecast rainfall accumulation",
           "component_scores": {
-            "rainfall": 3,
+            "rainfall": 0,
             "soil": 0,
             "river": 0,
             "satellite": 0,
             "vulnerability": 15
           },
           "factors": [
+            "Low rainfall",
             "Dry soil conditions",
             "Poor drainage infrastructure",
             "Low elevation (6.5 m)",
@@ -1168,19 +1154,20 @@
         "t48h": {
           "level": 0,
           "label": "NORMAL",
-          "score": 18,
-          "score_low": 14,
-          "score_high": 21,
+          "score": 15,
+          "score_low": 12,
+          "score_high": 18,
           "confidence": "medium",
           "key_driver": "Forecast rainfall accumulation",
           "component_scores": {
-            "rainfall": 3,
+            "rainfall": 0,
             "soil": 0,
             "river": 0,
             "satellite": 0,
             "vulnerability": 15
           },
           "factors": [
+            "Low rainfall",
             "Dry soil conditions",
             "Poor drainage infrastructure",
             "Low elevation (6.5 m)",
@@ -1188,21 +1175,22 @@
           ]
         },
         "t72h": {
-          "level": 1,
-          "label": "WATCH",
-          "score": 23,
-          "score_low": 16,
-          "score_high": 29,
+          "level": 0,
+          "label": "NORMAL",
+          "score": 15,
+          "score_low": 10,
+          "score_high": 19,
           "confidence": "low",
           "key_driver": "Forecast rainfall accumulation",
           "component_scores": {
-            "rainfall": 8,
+            "rainfall": 0,
             "soil": 0,
             "river": 0,
             "satellite": 0,
             "vulnerability": 15
           },
           "factors": [
+            "Low rainfall",
             "Dry soil conditions",
             "Poor drainage infrastructure",
             "Low elevation (6.5 m)",
@@ -1236,14 +1224,14 @@
           "Low elevation (9.0 m)",
           "High flood history area"
         ],
-        "rainfall_24h_mm": 2.0,
-        "rainfall_3d_mm": 13.3,
-        "rainfall_7d_mm": 13.4,
-        "forecast_24h_mm": 3.3,
-        "forecast_48h_mm": 3.1,
-        "forecast_72h_mm": 11.9,
-        "soil_moisture": 0.25,
-        "soil_moisture_deep": 0.28,
+        "rainfall_24h_mm": 1.6,
+        "rainfall_3d_mm": 13.4,
+        "rainfall_7d_mm": 13.5,
+        "forecast_24h_mm": 2.9,
+        "forecast_48h_mm": 1.4,
+        "forecast_72h_mm": 5.1,
+        "soil_moisture": 0.23,
+        "soil_moisture_deep": 0.27,
         "river_discharge_ratio": 0.0
       },
       "forecast": {
@@ -1296,19 +1284,20 @@
         "t72h": {
           "level": 0,
           "label": "NORMAL",
-          "score": 20,
-          "score_low": 14,
-          "score_high": 26,
+          "score": 15,
+          "score_low": 10,
+          "score_high": 19,
           "confidence": "low",
           "key_driver": "Forecast rainfall accumulation",
           "component_scores": {
-            "rainfall": 5,
+            "rainfall": 0,
             "soil": 0,
             "river": 0,
             "satellite": 0,
             "vulnerability": 15
           },
           "factors": [
+            "Low rainfall",
             "Dry soil conditions",
             "Poor drainage infrastructure",
             "Low elevation (9.0 m)",
@@ -1339,12 +1328,12 @@
           "Low rainfall",
           "Dry soil conditions"
         ],
-        "rainfall_24h_mm": 4.7,
-        "rainfall_3d_mm": 17.4,
-        "rainfall_7d_mm": 17.6,
-        "forecast_24h_mm": 3.5,
-        "forecast_48h_mm": 2.8,
-        "forecast_72h_mm": 13.0,
+        "rainfall_24h_mm": 4.6,
+        "rainfall_3d_mm": 17.7,
+        "rainfall_7d_mm": 17.9,
+        "forecast_24h_mm": 0.9,
+        "forecast_48h_mm": 1.4,
+        "forecast_72h_mm": 4.0,
         "soil_moisture": 0.08,
         "soil_moisture_deep": 0.24,
         "river_discharge_ratio": 0.0
@@ -1393,19 +1382,20 @@
         "t72h": {
           "level": 0,
           "label": "NORMAL",
-          "score": 9,
-          "score_low": 6,
-          "score_high": 11,
+          "score": 4,
+          "score_low": 2,
+          "score_high": 5,
           "confidence": "low",
           "key_driver": "Forecast rainfall accumulation",
           "component_scores": {
-            "rainfall": 5,
+            "rainfall": 0,
             "soil": 0,
             "river": 0,
             "satellite": 0,
             "vulnerability": 4
           },
           "factors": [
+            "Low rainfall",
             "Dry soil conditions"
           ]
         }
@@ -1414,14 +1404,14 @@
   ],
   "city_summary": {
     "current": {
-      "level_0": 13,
-      "level_1": 1,
+      "level_0": 12,
+      "level_1": 2,
       "level_2": 0,
       "level_3": 0
     },
     "t72h_worst_case": {
-      "level_0": 11,
-      "level_1": 3,
+      "level_0": 12,
+      "level_1": 2,
       "level_2": 0,
       "level_3": 0
     }
