@@ -1,67 +1,6 @@
 {
   "snapshots": [
     {
-      "date": "2026-09-22",
-      "districts": {
-        "chamkarmon": {
-          "level": 1,
-          "score": 45
-        },
-        "daun_penh": {
-          "level": 2,
-          "score": 54
-        },
-        "prampir_makara": {
-          "level": 1,
-          "score": 44
-        },
-        "tuol_kork": {
-          "level": 1,
-          "score": 44
-        },
-        "dangkor": {
-          "level": 2,
-          "score": 52
-        },
-        "mean_chey": {
-          "level": 2,
-          "score": 50
-        },
-        "russey_keo": {
-          "level": 2,
-          "score": 50
-        },
-        "sen_sok": {
-          "level": 2,
-          "score": 55
-        },
-        "pou_senchey": {
-          "level": 2,
-          "score": 52
-        },
-        "chroy_changvar": {
-          "level": 2,
-          "score": 54
-        },
-        "prek_pnov": {
-          "level": 2,
-          "score": 52
-        },
-        "chbar_ampov": {
-          "level": 2,
-          "score": 52
-        },
-        "kamboul": {
-          "level": 2,
-          "score": 56
-        },
-        "boeng_keng_kang": {
-          "level": 1,
-          "score": 41
-        }
-      }
-    },
-    {
       "date": "2026-09-23",
       "districts": {
         "chamkarmon": {
@@ -5492,6 +5431,67 @@
     },
     {
       "date": "2026-12-21",
+      "districts": {
+        "chamkarmon": {
+          "level": 0,
+          "score": 11
+        },
+        "daun_penh": {
+          "level": 0,
+          "score": 16
+        },
+        "prampir_makara": {
+          "level": 0,
+          "score": 10
+        },
+        "tuol_kork": {
+          "level": 0,
+          "score": 10
+        },
+        "dangkor": {
+          "level": 0,
+          "score": 18
+        },
+        "mean_chey": {
+          "level": 0,
+          "score": 16
+        },
+        "russey_keo": {
+          "level": 0,
+          "score": 16
+        },
+        "sen_sok": {
+          "level": 0,
+          "score": 17
+        },
+        "pou_senchey": {
+          "level": 0,
+          "score": 14
+        },
+        "chroy_changvar": {
+          "level": 0,
+          "score": 16
+        },
+        "prek_pnov": {
+          "level": 0,
+          "score": 18
+        },
+        "chbar_ampov": {
+          "level": 0,
+          "score": 18
+        },
+        "kamboul": {
+          "level": 0,
+          "score": 18
+        },
+        "boeng_keng_kang": {
+          "level": 0,
+          "score": 7
+        }
+      }
+    },
+    {
+      "date": "2026-12-22",
       "districts": {
         "chamkarmon": {
           "level": 0,
