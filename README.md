@@ -4,6 +4,7 @@
 
 [![Update Flood Data](https://github.com/chhounk/FloodKH/actions/workflows/update.yml/badge.svg)](https://github.com/chhounk/FloodKH/actions/workflows/update.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=phnom-penh-flood-risk)
 
 Hyperlocal flood monitoring and **72-hour prediction system** for Phnom Penh's 14 districts. Combines weather data, satellite imagery, and hydrological indicators to provide early flood warnings.
 
