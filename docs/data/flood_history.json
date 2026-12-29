@@ -1,67 +1,6 @@
 {
   "snapshots": [
     {
-      "date": "2026-09-29",
-      "districts": {
-        "chamkarmon": {
-          "level": 1,
-          "score": 25
-        },
-        "daun_penh": {
-          "level": 1,
-          "score": 26
-        },
-        "prampir_makara": {
-          "level": 0,
-          "score": 20
-        },
-        "tuol_kork": {
-          "level": 1,
-          "score": 27
-        },
-        "dangkor": {
-          "level": 1,
-          "score": 35
-        },
-        "mean_chey": {
-          "level": 1,
-          "score": 26
-        },
-        "russey_keo": {
-          "level": 1,
-          "score": 29
-        },
-        "sen_sok": {
-          "level": 1,
-          "score": 30
-        },
-        "pou_senchey": {
-          "level": 1,
-          "score": 31
-        },
-        "chroy_changvar": {
-          "level": 1,
-          "score": 30
-        },
-        "prek_pnov": {
-          "level": 1,
-          "score": 31
-        },
-        "chbar_ampov": {
-          "level": 1,
-          "score": 28
-        },
-        "kamboul": {
-          "level": 1,
-          "score": 35
-        },
-        "boeng_keng_kang": {
-          "level": 1,
-          "score": 21
-        }
-      }
-    },
-    {
       "date": "2026-09-30",
       "districts": {
         "chamkarmon": {
@@ -5540,6 +5479,67 @@
         "chbar_ampov": {
           "level": 0,
           "score": 15
+        },
+        "kamboul": {
+          "level": 0,
+          "score": 18
+        },
+        "boeng_keng_kang": {
+          "level": 0,
+          "score": 7
+        }
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "districts": {
+        "chamkarmon": {
+          "level": 0,
+          "score": 11
+        },
+        "daun_penh": {
+          "level": 0,
+          "score": 16
+        },
+        "prampir_makara": {
+          "level": 0,
+          "score": 10
+        },
+        "tuol_kork": {
+          "level": 0,
+          "score": 10
+        },
+        "dangkor": {
+          "level": 0,
+          "score": 18
+        },
+        "mean_chey": {
+          "level": 0,
+          "score": 16
+        },
+        "russey_keo": {
+          "level": 0,
+          "score": 13
+        },
+        "sen_sok": {
+          "level": 0,
+          "score": 17
+        },
+        "pou_senchey": {
+          "level": 0,
+          "score": 14
+        },
+        "chroy_changvar": {
+          "level": 0,
+          "score": 13
+        },
+        "prek_pnov": {
+          "level": 0,
+          "score": 15
+        },
+        "chbar_ampov": {
+          "level": 0,
+          "score": 18
         },
         "kamboul": {
           "level": 0,
