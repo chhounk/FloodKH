@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T04:44:23.318878+00:00",
+  "generated_at": "2026-12-30T13:35:05.058023+00:00",
   "model_version": "1.0.0",
   "data_sources_status": {
     "open_meteo": "ok",
@@ -37,7 +37,7 @@
         "forecast_24h_mm": 0.0,
         "forecast_48h_mm": 0.0,
         "forecast_72h_mm": 0.0,
-        "soil_moisture": 0.11,
+        "soil_moisture": 0.1,
         "soil_moisture_deep": 0.25,
         "river_discharge_ratio": 0.0
       },
@@ -134,7 +134,7 @@
         "forecast_24h_mm": 0.0,
         "forecast_48h_mm": 0.0,
         "forecast_72h_mm": 0.0,
-        "soil_moisture": 0.11,
+        "soil_moisture": 0.1,
         "soil_moisture_deep": 0.25,
         "river_discharge_ratio": 0.0
       },
@@ -235,7 +235,7 @@
         "forecast_24h_mm": 0.0,
         "forecast_48h_mm": 0.0,
         "forecast_72h_mm": 0.0,
-        "soil_moisture": 0.11,
+        "soil_moisture": 0.1,
         "soil_moisture_deep": 0.25,
         "river_discharge_ratio": 0.0
       },
@@ -329,8 +329,8 @@
         "rainfall_7d_mm": 0.4,
         "forecast_24h_mm": 0.0,
         "forecast_48h_mm": 0.0,
-        "forecast_72h_mm": 0.1,
-        "soil_moisture": 0.09,
+        "forecast_72h_mm": 0.0,
+        "soil_moisture": 0.08,
         "soil_moisture_deep": 0.26,
         "river_discharge_ratio": 0.0
       },
@@ -428,8 +428,8 @@
         "rainfall_7d_mm": 0.5,
         "forecast_24h_mm": 0.0,
         "forecast_48h_mm": 0.0,
-        "forecast_72h_mm": 0.2,
-        "soil_moisture": 0.17,
+        "forecast_72h_mm": 0.0,
+        "soil_moisture": 0.16,
         "soil_moisture_deep": 0.24,
         "river_discharge_ratio": 0.0
       },
@@ -537,8 +537,8 @@
         "rainfall_7d_mm": 0.3,
         "forecast_24h_mm": 0.0,
         "forecast_48h_mm": 0.0,
-        "forecast_72h_mm": 0.2,
-        "soil_moisture": 0.13,
+        "forecast_72h_mm": 0.0,
+        "soil_moisture": 0.12,
         "soil_moisture_deep": 0.2,
         "river_discharge_ratio": 0.0
       },
@@ -644,7 +644,7 @@
         "forecast_24h_mm": 0.0,
         "forecast_48h_mm": 0.0,
         "forecast_72h_mm": 0.0,
-        "soil_moisture": 0.15,
+        "soil_moisture": 0.14,
         "soil_moisture_deep": 0.24,
         "river_discharge_ratio": 0.0
       },
@@ -746,8 +746,8 @@
         "rainfall_7d_mm": 0.4,
         "forecast_24h_mm": 0.0,
         "forecast_48h_mm": 0.0,
-        "forecast_72h_mm": 0.1,
-        "soil_moisture": 0.09,
+        "forecast_72h_mm": 0.0,
+        "soil_moisture": 0.08,
         "soil_moisture_deep": 0.26,
         "river_discharge_ratio": 0.0
       },
@@ -848,8 +848,8 @@
         "rainfall_7d_mm": 0.4,
         "forecast_24h_mm": 0.0,
         "forecast_48h_mm": 0.0,
-        "forecast_72h_mm": 0.1,
-        "soil_moisture": 0.09,
+        "forecast_72h_mm": 0.0,
+        "soil_moisture": 0.08,
         "soil_moisture_deep": 0.26,
         "river_discharge_ratio": 0.0
       },
@@ -950,7 +950,7 @@
         "forecast_24h_mm": 0.0,
         "forecast_48h_mm": 0.0,
         "forecast_72h_mm": 0.0,
-        "soil_moisture": 0.2,
+        "soil_moisture": 0.18,
         "soil_moisture_deep": 0.24,
         "river_discharge_ratio": 0.0
       },
@@ -1057,7 +1057,7 @@
         "forecast_24h_mm": 0.0,
         "forecast_48h_mm": 0.0,
         "forecast_72h_mm": 0.0,
-        "soil_moisture": 0.15,
+        "soil_moisture": 0.14,
         "soil_moisture_deep": 0.24,
         "river_discharge_ratio": 0.0
       },
@@ -1163,8 +1163,8 @@
         "rainfall_7d_mm": 0.3,
         "forecast_24h_mm": 0.0,
         "forecast_48h_mm": 0.0,
-        "forecast_72h_mm": 0.2,
-        "soil_moisture": 0.13,
+        "forecast_72h_mm": 0.0,
+        "soil_moisture": 0.12,
         "soil_moisture_deep": 0.2,
         "river_discharge_ratio": 0.0
       },
@@ -1271,8 +1271,8 @@
         "rainfall_7d_mm": 0.5,
         "forecast_24h_mm": 0.0,
         "forecast_48h_mm": 0.0,
-        "forecast_72h_mm": 0.2,
-        "soil_moisture": 0.17,
+        "forecast_72h_mm": 0.0,
+        "soil_moisture": 0.16,
         "soil_moisture_deep": 0.24,
         "river_discharge_ratio": 0.0
       },
@@ -1378,7 +1378,7 @@
         "forecast_24h_mm": 0.0,
         "forecast_48h_mm": 0.0,
         "forecast_72h_mm": 0.0,
-        "soil_moisture": 0.11,
+        "soil_moisture": 0.1,
         "soil_moisture_deep": 0.25,
         "river_discharge_ratio": 0.0
       },
